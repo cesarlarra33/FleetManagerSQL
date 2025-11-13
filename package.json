@@ -1,0 +1,19 @@
+{
+  "name": "free-sgbd0012",
+  "version": "1.0.0",
+  "description": "Gestion de flotte de camions - projet SGBD",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "NODE_ENV=development node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "pg": "^8.16.3"
+  }
+}
