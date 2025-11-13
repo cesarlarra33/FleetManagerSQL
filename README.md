@@ -63,7 +63,7 @@ http://localhost:8080/
 ## Auteurs
 - **Maulard Jules**
 - **Derache Cédric**
-- **César Larraguetta**
+- **César Larragueta**
 - **Francois Mathieu**
 
 
